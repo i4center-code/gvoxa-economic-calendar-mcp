@@ -1,0 +1,42 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.gvoxa.mcp/economic-calendar",
+  "title": "Gvoxa Economic Calendar",
+  "description": "Real-time economic calendar MCP for Forex, Gold (XAUUSD), Energy & Crypto with live actuals & risk.",
+  "version": "1.0.0",
+  "websiteUrl": "https://mcp.gvoxa.com",
+  "repository": {
+    "url": "https://github.com/i4center-code/gvoxa-economic-calendar-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://mcp.gvoxa.com/gvoxa-logo.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    },
+    {
+      "src": "https://mcp.gvoxa.com/gvoxa-logo.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.gvoxa.com/mcp",
+      "headers": [
+        {
+          "name": "X-API-Key",
+          "description": "Optional Gvoxa Pro API key for unlimited calls, live actual release figures, Gold/Energy/Crypto calendars, and full pre-trade risk checks. Get instant access at https://mcp.gvoxa.com/pro",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
