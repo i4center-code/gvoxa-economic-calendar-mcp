@@ -16,6 +16,7 @@
   <img src="https://img.shields.io/badge/Transport-Streamable%20HTTP-6366f1?style=flat-square" alt="Streamable HTTP" />
   <img src="https://img.shields.io/badge/Runtime-Cloudflare%20Edge-f97316?style=flat-square" alt="Cloudflare Workers" />
   <img src="https://img.shields.io/badge/License-MIT-slate?style=flat-square" alt="MIT License" />
+  <a href="https://www.tensorblock.co/mcp/servers/github-i4center-code-gvoxa-economic-calendar-mcp-a0c5272f"><img src="https://mcp-index.tensorblock.co/v1/servers/github-i4center-code-gvoxa-economic-calendar-mcp-a0c5272f/badge.svg" alt="Indexed on TensorBlock MCP Index" /></a>
 </p>
 
 ---
